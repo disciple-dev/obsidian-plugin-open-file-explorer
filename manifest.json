@@ -1,0 +1,10 @@
+{
+	"id": "windows-file-explorer-links",
+	"name": "Open in File Explorer",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Convert links to local Windows filesystem so they can be opened in File Explorer.",
+	"author": "disciple-dev",
+	"authorUrl": "https://github.com/disciple-dev",
+	"isDesktopOnly": true
+}
